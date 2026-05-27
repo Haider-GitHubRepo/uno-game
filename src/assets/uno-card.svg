@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240" fill="none">
+  <rect width="160" height="240" rx="24" fill="#0f172a" />
+  <rect x="12" y="12" width="136" height="216" rx="18" fill="#15233f" stroke="#38bdf8" stroke-width="4" />
+  <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" fill="#f8fafc" font-size="52" font-family="Inter, sans-serif">UNO</text>
+</svg>
